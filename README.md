@@ -50,6 +50,4 @@ else:
    print("Not midnight at this timestamp")
 
 
-###
-###
-###
+
